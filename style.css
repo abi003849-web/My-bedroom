@@ -1,0 +1,433 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Google Sans", sans-serif;
+}
+
+body {
+    background-color: white;
+
+
+}
+
+.shipping {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0px 0px 0px 0px;
+    padding: 15px;  
+    background-color: rgb(52, 30, 193);
+    color: white;
+    font-size: 30px;
+   
+    box-shadow: 0px 5px 20px rgb(47, 40, 40);
+
+}
+
+.nav {
+    display: flex;
+    margin: 0px;
+    padding: 10px;
+    
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 10px;
+ 
+    background-color:white;
+    
+    box-shadow: 0px 1px 15px black;
+ 
+ 
+
+}
+
+.navbar {
+    margin: 0px;
+    padding-left: 80px;
+    align-items: center;
+    text-decoration: none;
+    color: rgb(35, 35, 203);
+    font-size: 10px;
+
+
+
+
+}
+
+.brand {
+    font-size: 30px;
+
+
+
+
+}
+
+.navlinks {
+    display: flex;
+    margin: 0px;
+    justify-content: center;
+    
+    list-style: none;
+    gap: 20px;
+
+}
+
+
+.link {
+    
+    text-decoration: none;
+    color: rgb(35, 35, 203);
+}
+.link:hover{
+    color: black;
+}
+#check{
+    display: none;
+}
+.icons{
+   font-size: 20px;
+   position: absolute;
+   cursor: pointer;
+   left: 1%;
+   display: none;
+}
+
+.navIcons{
+    display: flex;
+    gap: 50px;
+    text-decoration: none;
+    color: rgb(35, 35, 203);
+    margin-right: 80px;
+}
+.Sleep{
+   color: black;
+   margin-left: 50px;
+  margin-top: 0px;
+}
+.heroSection{
+    display: flex;
+    gap: 30px;
+   
+   justify-content: center;
+   align-items: center;
+}
+.heroIndex{
+    position: absolute;
+    z-index: 1;
+    left: 20px;
+    flex: 1;
+}
+.heroHead{
+    
+    font-size: 50px;
+    color: rgb(19, 19, 93);
+    margin-bottom: 15px;
+    
+}
+.heroButton{
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(35, 35, 184);
+    color: white;
+    border: none;
+   border-radius: 15px;
+  
+
+
+}
+.heroButton:hover{
+    background-color: black;
+    
+
+}
+.heroIndex{
+    flex: 1;
+    animation: FadeIn 1.5s ease;
+}
+.products{
+    padding: 0px 1% 80px 1%;
+   
+}
+.productHead{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    color: rgb(35, 35, 184);
+    font-size: 40px;
+}
+.productsubHead{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(120, 119, 119);
+    margin-bottom: 60px;
+}
+.productContainer{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.Cards{
+    
+    background-color: white;
+    width: 250px;
+    height: 350px;
+    padding: 0px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.7);
+    transition: 0.75s;
+    margin-bottom: 30px
+}
+.Cards:hover{
+    transform:translateY(-30px);
+
+}
+
+
+.cardImage{
+    width: 100%;
+    height: 50%;
+   border-top-left-radius: 15px;
+   border-top-right-radius: 15px;
+
+}
+.cardHead, .cardPara{
+    margin: 15px;
+}
+.cardHead{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.cardPara{
+    color: rgb(120, 119, 119) ;
+    font-weight: lighter;
+    font-size: 15px;
+}
+.cardbutton{
+  
+    margin-left: 15px;
+    padding-bottom: 20px;
+    cursor: pointer;
+    color: rgb(111, 111, 219);
+}
+.Description{
+       display: flex;
+      margin: 0px;
+     padding: 100px 0px;
+     
+    
+}
+.descContent{
+     display: block;
+    
+    
+     flex: 1;
+     background-color: rgb(49, 49, 143);
+     color: white;
+     align-items: center;
+   
+
+     
+}
+.descPara{
+    margin-bottom: 20px;
+   margin-top: 100px;
+   margin-left: 100px;
+  
+}
+.descTitle{
+    margin-bottom: 15px;
+    margin-left: 100px;
+   margin-right: 100px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 45px;
+}
+.descpara{
+    margin-bottom: 15px;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding-right: 30px;
+}
+.descImage{
+    flex: 1;
+   
+ 
+}
+.bedImage{
+    width: 100%;
+}
+.aboutus{
+    margin: 80px 0px 80px 0px ;
+     padding: 0px 20px;
+     height: 100px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     background: linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)) , url(https://mybedroom.in/cdn/shop/files/ChatGPT_Image_Jul_3_2026_03_31_11_PM.png?v=1783072902&width=2000);
+     background-size: cover;
+     background-position: center;
+     height: 400px;
+}
+.aboutHead{
+    font-size: 40px;
+    color: white;
+    margin-bottom: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.aboutButton{
+    font-size: 15px;
+    background-color: rgb(54, 54, 169);
+    border-radius: 25px;
+   color: white;
+   padding: 15px;
+    font-style: bold;
+    cursor: pointer;
+
+   border-color: white;
+
+}
+.aboutButton:hover {
+    background-color: white;
+    color: black;
+}
+
+.Contact{
+     height: 200px;
+    background-color: white;
+    padding: 0px 8%;
+    margin-bottom: 40px;
+   
+  
+    display: flex;
+    justify-content: space-between;
+   
+    flex-wrap: wrap;
+}
+.contactPara{
+    width: fit-content;
+}
+.contactHead{
+    margin: 20px 0px;
+    color: rgb(75, 75, 195);
+   font-family: 'Courier New', Courier, monospace;
+   font-weight: bold;
+   font-size: 30px;
+}
+.contactPara{
+    font-weight: lighter;
+    color: grey;
+    font-size: 14px;
+}
+.navHead, .supportHead, .footerContact{
+   margin: 20px 0px;
+   color:  rgb(75, 75, 195) ;
+   font-weight: bold;
+   font-size: 20px;
+   font-family: 'Courier New', Courier, monospace;
+}
+.supportLink{
+    text-decoration: none;
+    color: grey;
+    display: block;
+    margin-bottom: 15px;
+}
+.supportLink:hover{
+  transform: translateX(5px);
+}
+.contactDetails{
+  color:  rgb(75, 75, 195) ;
+  
+}
+.contactPhn{
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+
+}
+.contactMail{
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+.contactLocation{
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+.addressPara{
+    color: grey;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    color: grey;
+    margin-bottom: 30px;
+    font-size: 13px;
+}
+/* Animation */
+@keyframes FadeIn{
+    0%{
+        opacity: 0;
+        transform: translatex(40px);
+    }
+     100%{
+        opacity: 1;
+        transform: translatex(0px);
+    }
+}
+
+/* Responsive */
+@media (max-width:790px){
+    .brand{
+        font-size: 15px;
+    }
+   .icons{
+    display: flex;
+   }
+   #cancelicon{
+    display: none;
+   }
+   #check:checked~.icons #menuicon {
+    display: none;
+
+
+   } 
+   #check:checked~.icons #cancelicon {
+    display: flex;
+   }
+
+   
+   
+   
+   .navlinks{
+        position: absolute;
+        width: 10%;
+        top: 10%;
+        left: 0%;
+        display: none;
+        text-decoration: underline;
+        background-color: white;
+        backdrop-filter: blur(5px);
+        
+    }
+    #check:checked~.navlinks{
+        display: block;
+        height: fit-content;
+    }
+    .links{
+        text-align: left;
+        margin: 1.2rem 0px;
+    }
+    .link{
+        color: rgb(0, 0, 0);
+    }
+    .heroSection{
+        flex-direction: column;
+        align-items: center;
+    }
+    
+}
