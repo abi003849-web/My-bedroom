@@ -71,7 +71,7 @@ body {
     
     list-style: none;
     gap: 20px;
-
+ z-index: 1;
 }
 
 
@@ -109,13 +109,11 @@ body {
 .heroSection{
     display: flex;
     gap: 30px;
-   
    justify-content: center;
    align-items: center;
 }
 .heroIndex{
-    position: absolute;
-    z-index: 1;
+    position: absolute; 
     left: 20px;
     flex: 1;
 }
@@ -145,6 +143,7 @@ body {
 .heroIndex{
     flex: 1;
     animation: FadeIn 1.5s ease;
+    
 }
 .products{
     padding: 0px 1% 80px 1%;
@@ -300,6 +299,7 @@ body {
     background-color: white;
     padding: 0px 8%;
     margin-bottom: 40px;
+    
    
   
     display: flex;
@@ -405,29 +405,46 @@ body {
    
    .navlinks{
         position: absolute;
-        width: 10%;
-        top: 10%;
+        width: 100%;
+        top: 100%;
         left: 0%;
         display: none;
-        text-decoration: underline;
-        background-color: white;
-        backdrop-filter: blur(5px);
+        text-decoration: none;
+        backdrop-filter: blur(50px);
+        background-color: rgba(0, 0, 0, 0.5);
+        text-align: center;
+       font-weight: 500;
+       color: white;
+      z-index: 2;
         
     }
+    
+   
     #check:checked~.navlinks{
         display: block;
         height: fit-content;
+       
     }
     .links{
-        text-align: left;
+        text-align: center;
         margin: 1.2rem 0px;
+        
+        
     }
     .link{
-        color: rgb(0, 0, 0);
+        color: white;
+        
     }
     .heroSection{
         flex-direction: column;
         align-items: center;
+        z-index: 0;
     }
-    
+    .contact{
+      padding: auto;
+    }
+    .Description{
+        flex-direction: column;
+        align-items: center;
+    }
 }
